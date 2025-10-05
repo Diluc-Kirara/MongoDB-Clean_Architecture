@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoPerson.Api\\MongoPerson.Api.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.api\\controllers\\personcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoPerson.Api\\MongoPerson.Api.csproj|solutionrelative:src\\mongoperson.api\\controllers\\personcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoPerson.Application\\MongoPerson.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.application\\services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoPerson.Application\\MongoPerson.Application.csproj|solutionrelative:src\\mongoperson.application\\services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoPerson.Application\\MongoPerson.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.application\\services\\ipersonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoPerson.Application\\MongoPerson.Application.csproj|solutionrelative:src\\mongoperson.application\\services\\ipersonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}|src\\MongoPerson.Infrastructure\\MongoPerson.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.infrastructure\\persistence\\repositories\\personrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}|src\\MongoPerson.Infrastructure\\MongoPerson.Infrastructure.csproj|solutionrelative:src\\mongoperson.infrastructure\\persistence\\repositories\\personrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C36D050-9450-49A3-A224-E7C5A081056F}|src\\MongoPerson.Domain\\MongoPerson.Domain.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.domain\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C36D050-9450-49A3-A224-E7C5A081056F}|src\\MongoPerson.Domain\\MongoPerson.Domain.csproj|solutionrelative:src\\mongoperson.domain\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}|src\\MongoPerson.Infrastructure\\MongoPerson.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.infrastructure\\persistence\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}|src\\MongoPerson.Infrastructure\\MongoPerson.Infrastructure.csproj|solutionrelative:src\\mongoperson.infrastructure\\persistence\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoPerson.Api\\MongoPerson.Api.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongoperson\\src\\mongoperson.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoPerson.Api\\MongoPerson.Api.csproj|solutionrelative:src\\mongoperson.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPersonService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Application\\Services\\IPersonService.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Application\\Services\\IPersonService.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Application\\Services\\IPersonService.cs",
+              "RelativeToolTip": "src\\MongoPerson.Application\\Services\\IPersonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:05:24.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Domain\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Domain\\Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Domain\\Entities\\Person.cs",
+              "RelativeToolTip": "src\\MongoPerson.Domain\\Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:54:50.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Infrastructure\\Persistence\\Repositories\\PersonRepository.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Infrastructure\\Persistence\\Repositories\\PersonRepository.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Infrastructure\\Persistence\\Repositories\\PersonRepository.cs",
+              "RelativeToolTip": "src\\MongoPerson.Infrastructure\\Persistence\\Repositories\\PersonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:45:38.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Infrastructure\\Persistence\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Infrastructure\\Persistence\\MongoDbContext.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Infrastructure\\Persistence\\MongoDbContext.cs",
+              "RelativeToolTip": "src\\MongoPerson.Infrastructure\\Persistence\\MongoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:41:40.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Application\\Services\\PersonService.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Application\\Services\\PersonService.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Application\\Services\\PersonService.cs",
+              "RelativeToolTip": "src\\MongoPerson.Application\\Services\\PersonService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:36:50.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonController.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Api\\Controllers\\PersonController.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Api\\Controllers\\PersonController.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Api\\Controllers\\PersonController.cs",
+              "RelativeToolTip": "src\\MongoPerson.Api\\Controllers\\PersonController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:35:56.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MongoPerson.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoPerson\\src\\MongoPerson.Api\\Program.cs",
+              "RelativeToolTip": "src\\MongoPerson.Api\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:54:54.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

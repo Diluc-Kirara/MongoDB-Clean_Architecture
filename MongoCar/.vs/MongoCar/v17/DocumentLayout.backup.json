@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoCar.Application\\MongoCar.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongocar\\src\\mongocar.application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55709F91-35A3-4973-97A4-D1D0CE2DC30F}|src\\MongoCar.Application\\MongoCar.Application.csproj|solutionrelative:src\\mongocar.application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C36D050-9450-49A3-A224-E7C5A081056F}|src\\MongoCar.Domain\\MongoCar.Domain.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongocar\\src\\mongocar.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C36D050-9450-49A3-A224-E7C5A081056F}|src\\MongoCar.Domain\\MongoCar.Domain.csproj|solutionrelative:src\\mongocar.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoCar.Api\\MongoCar.Api.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mongo\\mongocar\\src\\mongocar.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}|src\\MongoCar.Api\\MongoCar.Api.csproj|solutionrelative:src\\mongocar.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Application\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "src\\MongoCar.Application\\Services\\CarService.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Application\\Services\\CarService.cs",
+              "RelativeToolTip": "src\\MongoCar.Application\\Services\\CarService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwEMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:39:45.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Domain\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "src\\MongoCar.Domain\\Entities\\Car.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Domain\\Entities\\Car.cs",
+              "RelativeToolTip": "src\\MongoCar.Domain\\Entities\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:38:12.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MongoCar.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Mongo\\MongoCar\\src\\MongoCar.Api\\Program.cs",
+              "RelativeToolTip": "src\\MongoCar.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:37:21.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

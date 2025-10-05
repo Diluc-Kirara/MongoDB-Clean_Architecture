@@ -1,0 +1,17 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Application.runtimeconfig.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\bin\Debug\net8.0\MongoUser.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUse.70E2367D.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\refint\MongoUser.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\MongoUser.Application.genruntimeconfig.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoUser\src\MongoUser.Application\obj\Debug\net8.0\ref\MongoUser.Application.dll

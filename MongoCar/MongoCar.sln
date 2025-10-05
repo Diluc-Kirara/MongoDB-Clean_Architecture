@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoCar.Domain", "src\MongoCar.Domain\MongoCar.Domain.csproj", "{6C36D050-9450-49A3-A224-E7C5A081056F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoCar.Application", "src\MongoCar.Application\MongoCar.Application.csproj", "{55709F91-35A3-4973-97A4-D1D0CE2DC30F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoCar.Api", "src\MongoCar.Api\MongoCar.Api.csproj", "{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoCar.Infrastructure", "src\MongoCar.Infrastructure\MongoCar.Infrastructure.csproj", "{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C36D050-9450-49A3-A224-E7C5A081056F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C36D050-9450-49A3-A224-E7C5A081056F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C36D050-9450-49A3-A224-E7C5A081056F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C36D050-9450-49A3-A224-E7C5A081056F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55709F91-35A3-4973-97A4-D1D0CE2DC30F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55709F91-35A3-4973-97A4-D1D0CE2DC30F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55709F91-35A3-4973-97A4-D1D0CE2DC30F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55709F91-35A3-4973-97A4-D1D0CE2DC30F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BBC76E7-27BB-4CB4-A707-76A6B28882EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6C36D050-9450-49A3-A224-E7C5A081056F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{55709F91-35A3-4973-97A4-D1D0CE2DC30F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7BBC76E7-27BB-4CB4-A707-76A6B28882EC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{68C5E27A-D07A-3DEB-29BC-9A7AF48C3152} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D881D36-9E7A-4E9E-A5CA-17DE8CDB9DA4}
+	EndGlobalSection
+EndGlobal

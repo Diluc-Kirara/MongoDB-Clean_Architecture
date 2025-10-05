@@ -1,0 +1,12 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\bin\Debug\net8.0\MongoComputer.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\bin\Debug\net8.0\MongoComputer.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\bin\Debug\net8.0\MongoComputer.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\refint\MongoComputer.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\MongoComputer.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoComputer\src\MongoComputer.Domain\obj\Debug\net8.0\ref\MongoComputer.Domain.dll

@@ -1,0 +1,12 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\bin\Debug\net8.0\MongoCar.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\bin\Debug\net8.0\MongoCar.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\bin\Debug\net8.0\MongoCar.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\refint\MongoCar.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\MongoCar.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\Mongo\MongoCar\src\MongoCar.Domain\obj\Debug\net8.0\ref\MongoCar.Domain.dll
